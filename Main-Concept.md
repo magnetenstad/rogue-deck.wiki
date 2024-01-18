@@ -1,0 +1,3 @@
+- Turn based
+- Roguelike (?) or like pokemon (?)
+- Deck builder
