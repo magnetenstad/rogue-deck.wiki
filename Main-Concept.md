@@ -1,3 +1,6 @@
 - Turn based
-- Roguelike (?) or like pokemon (?)
+- Grid based
 - Deck builder
+- Roguelike (?) or like pokemon (?)
+
+
